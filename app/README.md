@@ -26,19 +26,7 @@ The application is developed using Streamlit, which provides a simple and user-f
 - Streamlit
 - Joblib
 
-## 📂 Project Structure
 
-```text
-Resume-Screening-and-Job-Category/
-│
-├── app/
-│   ├── app.py
-│   ├── resume_model.pkl
-│   └── tfidf_vectorizer.pkl
-│
-├── README.md
-└── requirements.txt
-```
 
 ## ⚙️ Features
 
